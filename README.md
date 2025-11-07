@@ -2,6 +2,10 @@
 
 MCP-APIKit is a microservice control plane (MCP) server designed specifically for Windsurf IDE integration. It fetches API information from Eolink OpenAPI and provides it to the IDE's MCP client, enabling seamless API integration and management within your development environment.
 
+<a href="https://glama.ai/mcp/servers/@scarqin/mcp-apikit">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@scarqin/mcp-apikit/badge" alt="MCP-APIKit MCP server" />
+</a>
+
 ## Features
 
 - Connects to Eolink OpenAPI to retrieve API specifications
